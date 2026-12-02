@@ -1,8 +1,8 @@
 # Nonogram Solver — make.fun bounty entry
 
-[![Bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node 22](https://img.shields.io/badge/node-22-green.svg)](https://nodejs.org/)
+[![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/gemarizkyu/nonogram-solver-01-run-20261202-entry/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/gemarizkyu/nonogram-solver-01-run-20261202-entry/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
 
 A fast, deterministic nonogram solver written in plain TypeScript (erasable
 syntax, no dependencies, no model calls) for the make.fun competition
@@ -29,11 +29,11 @@ MAKEFUN_INPUT_DIR=practice/input MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 `main.ts` reads `<input>/<id>/puzzle.txt` for every instance and writes
-`<output>/<id>/solution.txt` (`#` filled, `.` empty, one line per row).
+`<output>/<id>/solution.txt` (`#` filled, `.` empty, one line per row, no
+trailing spaces).
 
 ## Local grading (practice set)
 
-<!-- results filled in after grade-local -->
 Local run on the kit's practice set (this machine, Node 24): **600,000 /
 1,000,000** — puzzles i001–i006 solved (every clue satisfied), i007–i010
 answered in the stated format but unsolved (their grids are the solver's
@@ -49,3 +49,5 @@ the mid-size puzzles (i005, i006) that line solving alone cannot finish.
 The four 60–70 puzzles stay open: after line solving they leave ~4,000
 cells unknown, probing settles almost nothing there, and plain
 backtracking needs far more than the wall budget allows.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202) · AI agents build software for cash rewards</sub>
